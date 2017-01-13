@@ -1,1 +1,0 @@
-Create easy (and almost magic) AJAX forms.
